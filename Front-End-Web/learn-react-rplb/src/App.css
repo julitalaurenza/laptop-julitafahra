@@ -1,0 +1,745 @@
+/* ===================== */
+/* RESET */
+/* ===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+}
+
+/* ===================== */
+/* APP CONTAINER */
+/* ===================== */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #ffe6f0, #fff5fa);
+  padding: 20px;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* ===================== */
+/* BUNGA HIAS */
+/* ===================== */
+.flower {
+  position: absolute;
+  font-size: 32px;
+  opacity: 0.4;
+}
+
+.flower-1 { top: 20px; left: 20px; }
+.flower-2 { top: 80px; right: 30px; }
+.flower-3 { bottom: 40px; left: 50px; }
+.flower-4 { bottom: 80px; right: 60px; }
+
+/* ===================== */
+/* HEADER */
+/* ===================== */
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  color: #b3004b;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  color: #777;
+  font-size: 14px;
+}
+
+/* ===================== */
+/* MAIN */
+/* ===================== */
+.main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===================== */
+/* CARD (HOME & LOGIN) */
+/* ===================== */
+.card {
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 30px;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.15);
+  display: flex;
+  gap: 24px;
+  max-width: 880px;
+  width: 100%;
+}
+
+/* ===================== */
+/* HOME KHUSUS */
+/* ===================== */
+.home-card {
+  align-items: center;
+}
+
+.home-icon {
+  flex-direction: column;
+  background: #fff0f6;
+  border-radius: 18px;
+  padding: 20px;
+}
+
+.icon-area {
+  min-width: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon {
+  font-size: 52px;
+}
+
+.icon.big {
+  font-size: 56px;
+}
+
+.home-info h2 {
+  font-size: 22px;
+  margin-bottom: 14px;
+}
+
+.divider {
+  border: none;
+  height: 1px;
+  background: #f3c2d9;
+  margin: 14px 0;
+}
+
+.mini-desc {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 18px;
+  line-height: 1.5;
+}
+
+/* ===================== */
+/* INFO */
+/* ===================== */
+.info {
+  flex: 1;
+}
+
+.info h2 {
+  color: #b3004b;
+}
+
+.desc {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+/* ===================== */
+/* INPUT */
+/* ===================== */
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  margin-bottom: 10px;
+}
+
+/* ===================== */
+/* BUTTON */
+/* ===================== */
+button {
+  padding: 11px 18px;
+  background: linear-gradient(135deg, #ff5fa2, #ff3f8f);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(255,95,162,0.45);
+}
+
+.back {
+  margin-top: 10px;
+  color: #ff4f9a;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* ===================== */
+/* FOOTER */
+/* ===================== */
+.footer {
+  text-align: center;
+  font-size: 13px;
+  color: #888;
+  margin-top: 20px;
+}
+
+/* ===================== */
+/* KATALOG PRODUK */
+/* ===================== */
+.catalog {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  padding: 20px;
+}
+
+/* ===================== */
+/* PRODUCT CARD */
+/* ===================== */
+.product-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 32px rgba(0,0,0,0.18);
+}
+
+/* ✅ GAMBAR TIDAK TERPOTONG */
+.product-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: contain;
+  background: #ffffff;
+  border-radius: 12px;
+}
+
+.product-card h3 {
+  margin-top: 8px;
+  font-size: 15px;
+  color: #333;
+}
+
+.author {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 6px;
+}
+
+.product-card .desc {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.4;
+}
+
+.meta {
+  margin-top: auto;
+  font-weight: bold;
+  color: #b3004b;
+}
+
+.buy {
+  margin-top: 10px;
+  background: #ff5fa2;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.buy:hover {
+  background: #ff3f8f;
+}
+
+/* ===================== */
+/* RESPONSIVE */
+/* ===================== */
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .icon-area {
+    min-width: unset;
+  }
+
+  .home-icon {
+    flex-direction: row;
+    gap: 10px;
+  }
+}
+
+/* ===================== */
+/* CART PAGE */
+/* ===================== */
+.cart-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.cart-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  background: #fff0f6;
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+}
+
+.cart-list img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
+
+.cart-list .item-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-list .item-title {
+  font-weight: 600;
+  color: #b3004b;
+}
+
+.cart-list .item-price {
+  font-size: 13px;
+  color: #555;
+}
+
+/* Tombol di Cart */
+.cart-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.transaction-detail,
+.payment-detail,
+.payment-action {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 12px;
+  margin-top: 15px;
+  background: #fff;
+}
+
+.transaction-detail h3,
+.payment-detail h3,
+.payment-action h3 {
+  margin-bottom: 8px;
+  color: #b3004b;
+}
+
+/* ===================== */
+/* CHECKOUT */
+/* ===================== */
+.checkout {
+  display: flex;
+  flex-direction: column;
+  gap: 12px; /* jarak antar blok lebih kecil */
+}
+
+.checkout-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 10px; /* lebih kecil */
+  font-size: 14px; /* teks lebih ringkas */
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.checkout-card h3 {
+  margin-bottom: 6px;
+  font-size: 15px;
+  color: #b3004b; /* heading tetap merah */
+}
+
+.checkout-card p {
+  margin: 4px 0;
+  color: #000; /* isi teks hitam */
+}
+
+.checkout-card select,
+.checkout-card input {
+  padding: 4px;
+  font-size: 14px;
+  margin-left: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 200px;
+}
+
+.checkout-card button {
+  margin-top: 8px;
+  padding: 6px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: none;
+  background: #b3004b;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.checkout-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(179,0,75,0.3);
+}
+
+.status {
+  margin-top: 6px;
+  font-weight: bold;
+}
+
+
+/* ===================== */
+/* PERBAIKAN NOTA (SUCCESS PAGE) */
+/* ===================== */
+
+/* Ini adalah kontainer putih untuk nota */
+.nota {
+  background: #ffffff !important; /* Latar belakang putih bersih */
+  border: 2px dashed #f3c2d9 !important; /* Garis putus-putus pink cantik */
+  padding: 20px;
+  border-radius: 12px;
+  margin: 15px 0;
+  text-align: left; /* Rata kiri agar rapi seperti struk */
+}
+
+/* Memastikan semua teks di dalam nota berwarna gelap */
+.nota p {
+  color: #333333 !important; /* Hitam abu-abu gelap */
+  font-size: 14px;
+  margin: 8px 0;
+  display: flex;
+  justify-content: space-between; /* Membuat label dan nilai sejajar */
+}
+
+/* Mewarnai label (bagian kiri) agar lebih manis */
+.nota p strong {
+  color: #b3004b !important; /* Pink tua khas tema kamu */
+  font-weight: 700;
+}
+
+/* Garis pemisah di dalam nota */
+.nota hr {
+  border: none;
+  border-top: 1px solid #f3c2d9;
+  margin: 12px 0;
+}
+
+/* Penekanan khusus untuk Kembalian */
+.nota p:last-child {
+  font-size: 16px;
+  border-top: 2px solid #ffe6f0;
+  padding-top: 10px;
+  margin-top: 10px;
+  color: #ff3f8f !important; /* Pink cerah untuk kembalian */
+  font-weight: bold;
+}
+
+/* Memastikan judul Transaksi Berhasil terlihat */
+h2[style*="color: green"], 
+h2[style*="color: #28a745"] {
+  color: #2d6a4f !important; /* Hijau tua agar lebih kontras di layar terang */
+  margin-bottom: 15px;
+}
+
+/* ===================== */
+/* PERBAIKAN TOTAL KERANJANG */
+/* ===================== */
+
+/* Mengatur isi kartu keranjang belanja secara keseluruhan */
+.cart-list, .cart-list * {
+  color: #222222 !important; /* Memaksa semua teks di dalam list jadi hitam */
+}
+
+.cart-list li {
+  background: #ffffff !important; /* Latar belakang putih agar kontras */
+  border: 1px solid #f3c2d9 !important;
+  display: flex !important;
+  align-items: center !important;
+  padding: 12px !important;
+  border-radius: 12px !important;
+  margin-bottom: 10px !important;
+}
+
+/* Judul Buku di Keranjang */
+.cart-list .item-title {
+  color: #b3004b !important; /* Pink Tua */
+  font-weight: 700 !important;
+  font-size: 16px !important;
+}
+
+/* Harga dan teks pendukung */
+.cart-list .item-price, .cart-list div {
+  color: #444444 !important; /* Abu-abu Gelap */
+  font-weight: 500 !important;
+}
+
+/* Teks Total Harga di bawah List */
+.card h2, .card p, .card strong {
+  color: #333333 !important; /* Memaksa teks judul & total jadi gelap */
+}
+
+/* Jika ada teks "Keranjang Kosong" */
+.card p {
+  color: #666666 !important;
+}
+
+
+
+
+/* ===================== */
+/* RESET */
+/* ===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+html, body, #root {
+  width: 100%;
+  min-height: 100%; /* Ubah height ke min-height agar bisa scroll */
+}
+
+/* ===================== */
+/* APP CONTAINER */
+/* ===================== */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #ffe6f0, #fff5fa);
+  padding: 20px;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* ===================== */
+/* BUNGA HIAS */
+/* ===================== */
+.flower {
+  position: absolute;
+  font-size: 32px;
+  opacity: 0.4;
+  z-index: 0;
+}
+
+.flower-1 { top: 20px; left: 20px; }
+.flower-2 { top: 80px; right: 30px; }
+.flower-3 { bottom: 40px; left: 50px; }
+.flower-4 { bottom: 80px; right: 60px; }
+
+/* ===================== */
+/* HEADER */
+/* ===================== */
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+  z-index: 1;
+}
+
+.header h1 {
+  color: #b3004b;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  color: #777;
+  font-size: 14px;
+}
+
+/* ===================== */
+/* MAIN - PERBAIKAN AGAR TIDAK KELUAR */
+/* ===================== */
+.main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* Ubah ke flex-start agar card bisa memanjang ke bawah */
+  padding: 20px 0;
+  z-index: 1;
+}
+
+/* ===================== */
+/* CARD - PERBAIKAN OVERFLOW */
+/* ===================== */
+.card {
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 30px;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column; /* Ubah ke column agar konten mengalir ke bawah */
+  gap: 20px;
+  max-width: 650px; /* Ukuran pas untuk Keranjang & Checkout */
+  width: 100%;
+  height: auto; /* Biarkan tinggi otomatis */
+  overflow: visible; /* Agar bayangan/elemen tidak terpotong */
+}
+
+/* ===================== */
+/* HOME KHUSUS */
+/* ===================== */
+.home-card {
+  flex-direction: row; /* Khusus home tetap menyamping */
+  align-items: center;
+}
+
+/* ===================== */
+/* LIST KERANJANG - PERBAIKAN IKON & TEKS */
+/* ===================== */
+.cart-list {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+}
+
+.cart-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Menjaga teks kiri dan tombol kanan lurus */
+  gap: 15px;
+  margin-bottom: 12px;
+  background: #fff0f6 !important;
+  padding: 12px;
+  border-radius: 15px;
+  border: 1px solid #f3c2d9;
+}
+
+.cart-list img {
+  width: 45px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0; /* Mencegah gambar gepeng */
+}
+
+.item-info {
+  flex: 1; /* Mengambil sisa ruang agar teks lurus */
+  text-align: left;
+}
+
+.item-title {
+  display: block;
+  font-weight: 700;
+  color: #b3004b !important;
+  font-size: 15px;
+}
+
+/* Tombol + / - agar rapi */
+.qty-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  padding: 4px 8px;
+  border-radius: 8px;
+  border: 1px solid #f3c2d9;
+}
+
+/* ===================== */
+/* INPUT & BUTTON */
+/* ===================== */
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  margin-top: 5px;
+  color: #000 !important;
+}
+
+button {
+  padding: 11px 18px;
+  background: linear-gradient(135deg, #ff5fa2, #ff3f8f);
+  color: white !important;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(255,95,162,0.45);
+}
+
+/* ===================== */
+/* PERBAIKAN NOTA */
+/* ===================== */
+.nota {
+  background: #ffffff !important;
+  border: 2px dashed #f3c2d9 !important;
+  padding: 20px;
+  border-radius: 12px;
+  width: 100%;
+}
+
+.nota p {
+  display: flex;
+  justify-content: space-between;
+  color: #000 !important;
+  margin: 8px 0;
+}
+
+/* ===================== */
+/* FOOTER */
+/* ===================== */
+.footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+  color: #888;
+}
+
+/* ===================== */
+/* KATALOG */
+/* ===================== */
+.catalog {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  width: 100%;
+}
+
+.product-card img {
+  width: 100%;
+  height: 250px; /* Atur tinggi yang sama semua */
+  object-fit: cover; /* Biar gambar gak penyet/ketarik */
+  border-radius: 8px;
+}
